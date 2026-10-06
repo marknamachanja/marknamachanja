@@ -41,9 +41,4 @@
 
 ---
 
-### GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=marknamachanja&show_icons=true&theme=radical&hide_border=true&bg_color=121212" alt="Mark's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marknamachanja&layout=compact&theme=radical&hide_border=true&bg_color=121212" alt="Top Languages" />
-</div>
