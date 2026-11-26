@@ -1,44 +1,43 @@
-<div align="center">
-  <h1>Hi there, I'm Mark Namachanja 👋</h1>
-  <p><strong>Software Developer & Founder</strong> specializing in cross-platform mobile apps and scalable backend systems.</p>
-  
-  <p>
-    </a>
-    <a href="mailto:marknamachanja1@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email Badge"/></a>
-  </p>
-</div>
+<p align="center">
+  <img src="assets/kanga-header.svg" width="100%" alt="Mark Namachanja. I build mobile apps and the backends behind them. Nairobi, Kenya. Haba na haba hujaza kibaba: little by little, the measure fills.">
+</p>
 
----
+I started out keeping satellite and cellular links alive for remote sites across Kenya, South Sudan and Somalia. Now I build the software on top: React Native apps, Node.js and Python backends, and the databases behind them. Most of what I know I learned by shipping. Haba na haba.
 
-### About Me
-- Founder of **FLonac Company Limited**.
-- Building production-ready cross-platform mobile applications with **React Native & Expo**.
-- Architecting robust backend web services using **Node.js, Express.js, Supabase, and PostgreSQL**.
-- Exploring game mechanics and 2D mechanics using **Unity & C#**.
-- Based in **Nairobi, Kenya**.
+### What I've built
 
----
+<p align="center">
+  <img src="assets/card-vezza.svg" width="100%" alt="Vezza: peer-to-peer car rental marketplace built with React Native, Expo, Node.js, Express, Supabase and PostgreSQL.">
+</p>
 
-### Tech Stack & Tools
+<p align="center">
+  <img src="assets/card-pinkeja.svg" width="49%" alt="PinKeja: house hunting app built with React Native, Supabase and maps.">
+  <img src="assets/card-ekatiba.svg" width="49%" alt="E-katiba: offline Constitution of Kenya app with fuzzy search.">
+</p>
 
-| Category | Technologies |
-| :--- | :--- |
-| **Mobile & Frontend** | `React Native`, `Expo`, `TypeScript`, `JavaScript`, `HTML5`, `CSS3` |
-| **Backend & Databases** | `Node.js`, `Express.js`, `Supabase`, `PostgreSQL`, `REST APIs` |
-| **Payments & Integrations** | `Paystack`, `IntaSend`, `Pesapal`, `Flutterwave` |
-| **DevOps & Tools** | `Git`, `GitHub`, `VS Code`, `Android Studio`, `Linux (Fedora/Kali)` |
-| **Game Dev** | `Unity`, `C#` |
+<p align="center">
+  <a href="https://github.com/marknamachanja/fraud_detection_pattern_analyzer"><img src="assets/card-fraud.svg" width="49%" alt="Fraud Pattern Analyzer: Neo4j graph dashboard for insurance claims."></a>
+  <a href="https://github.com/marknamachanja/x_electronics"><img src="assets/card-xelectronics.svg" width="49%" alt="X Electronics WMS: Frappe warehouse management system with moving-average valuation."></a>
+</p>
 
----
+### Stack
 
-### Featured Projects
+<p align="center">
+  <img src="assets/beadwork-stack.svg" width="100%" alt="Mobile: React Native, Expo, Kotlin, Java, Android. Backend: Node.js, Express, FastAPI, C# .NET 8. Data: PostgreSQL, Supabase, MongoDB, Neo4j, Snowflake. Craft: Git, GitHub Actions, Figma, Play Store releases.">
+</p>
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Vezza](https://github.com/marknamachanja/vezza)** | A peer-to-peer vehicle rental platform optimized for direct reservations and lead generation. | `React Native`, `Node.js`, `Supabase`, `PostgreSQL` |
-| **[E-katiba](https://github.com/marknamachanja/e-katiba)** | An offline-first mobile dictionary and reference app for the Kenyan Constitution. | `React Native`, `Expo`, `JSON` |
-| **[PinKeja](https://github.com/marknamachanja/pinkeja)** | A modern house-hunting mobile application designed to simplify rental searches. | `React Native`, `TypeScript`, `Node.js` |
+### The route so far
 
----
+<p align="center">
+  <img src="assets/rail-journey.svg" width="100%" alt="2019 eMobilis mobile development programme. 2022 FinTech Group Kenya software engineering intern. 2023 to 2024 satellite engineer at Satellite Options Solutions, plus Cisco CCNAv7 networking course. 2023 Vezza begins. Now awaiting graduation in Software Engineering.">
+</p>
 
+### Tuongee
 
+Open to mobile and full-stack roles. Email me at [marknamachanja1@gmail.com](mailto:marknamachanja1@gmail.com).
+
+<p align="center">
+  <img src="assets/kanga-footer.svg" width="100%" alt="">
+</p>
+
+<sub>This page is laid out like a kanga: a printed border (pindo), a centre (mji) and a message (jina). The jina reads <i>haba na haba hujaza kibaba</i>, "little by little, the measure fills."</sub>
