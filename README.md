@@ -29,7 +29,7 @@ I started out keeping satellite and cellular links alive for remote sites across
 ### The route so far
 
 <p align="center">
-  <img src="assets/rail-journey.svg" width="100%" alt="2019 eMobilis mobile development programme. 2022 FinTech Group Kenya software engineering intern. 2023 to 2024 satellite engineer at Satellite Options Solutions, plus Cisco CCNAv7 networking course. 2023 Vezza begins. Now awaiting graduation in Software Engineering.">
+  <img src="assets/rail-journey.svg" width="100%" alt="2019 eMobilis mobile development programme. 2022 FinTech Group Kenya software engineering intern. 2023 to 2024 satellite engineer at Satellite Options Solutions. 2023 Vezza begins; now live on Google Play and the App Store. 2026 BSc Software Engineering, Zetech University. Now full-stack engineer at CIC Insurance Group.">
 </p>
 
 ### Tuongee
